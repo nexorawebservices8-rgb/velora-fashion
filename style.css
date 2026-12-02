@@ -894,3 +894,6 @@ body.cart-open {
   opacity: 1;
   transform: translateY(0);
 }
+.product-card {
+  scroll-margin-top: 110px;
+}
